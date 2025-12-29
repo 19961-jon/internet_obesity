@@ -1,0 +1,17 @@
+("Telemedicine"[Mesh] OR "Mobile Applications"[Mesh] OR "Internet-Based Intervention"[Mesh] OR 
+   "Text Messaging"[Mesh] OR "Wearable Electronic Devices"[Mesh] OR "mHealth"[tiab] OR 
+   "eHealth"[tiab] OR "digital health"[tiab] OR "digital intervention"[tiab] OR 
+   "mobile health"[tiab] OR "smartphone app"[tiab] OR "mobile application"[tiab] OR 
+   "web-based intervention"[tiab] OR "online program"[tiab] OR "telehealth"[tiab] OR 
+   "e-intervention"[tiab])
+  AND
+  ("Obesity/therapy"[Mesh] OR "Overweight/therapy"[Mesh] OR "Weight Reduction Programs"[Mesh] OR 
+   "Weight Loss"[Mesh] OR "Weight Loss Programs"[Mesh] OR "Body Weight Maintenance"[Mesh] OR 
+   "obesity"[tiab] OR "overweight"[tiab] OR "weight loss"[tiab] OR "weight management"[tiab] OR 
+   "weight reduction"[tiab] OR "weight control"[tiab] OR "BMI"[tiab])
+  AND
+  ("Randomized Controlled Trial"[pt] OR "Controlled Clinical Trial"[pt] OR "Clinical Trial"[pt] OR 
+   "randomized controlled trial"[tiab] OR "RCT"[tiab] OR "randomised"[tiab] OR "randomized"[tiab] OR 
+   "clinical trial"[tiab] OR "controlled trial"[tiab] OR "intervention study"[tiab])
+  NOT
+  ("Meta-Analysis"[pt] OR "Systematic Review"[pt] OR "Review"[pt])
